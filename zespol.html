@@ -377,6 +377,10 @@ p{margin:0}
 .cta .ztel svg{width:20px;height:20px;color:var(--lim)}
 .cta .linia{position:absolute;left:0;right:0;top:18px;width:100%;height:70px;color:var(--lim);opacity:.5}
 @media (min-width:1000px){.cta .wrap{grid-template-columns:1.2fr .8fr}.cta .akcje{justify-content:flex-end}}
+/* zdjęcie zespołu na telefonie (na szerokim ekranie jest w nagłówku) */
+.zes-zd{margin:0 0 clamp(24px,4vw,40px);border-radius:4px;overflow:hidden;aspect-ratio:4/3;background:#dfe6e4}
+.zes-zd img{width:100%;height:100%;object-fit:cover}
+@media (min-width:1000px){.zes-zd{display:none}}
 /* o mnie skrot */
 .oms .portret{width:min(100%,440px)}
 /* blog */
@@ -455,7 +459,7 @@ p{margin:0}
       <h1 id="h1">Przestrzeń Dobrostanu - pracujemy zespołowo</h1>
       <p class="lead">W poradni na os. Słonecznej 4 pracuję razem z psychologiem i terapeutką. Każda z nas zajmuje się tym, na czym zna się najlepiej - a Ty masz wszystko w jednym miejscu.</p>
     </div>
-    <div class="ph-zd"><img src="img/stacjonarne-900.webp" srcset="img/stacjonarne-600.webp 600w, img/stacjonarne-900.webp 900w" sizes="38vw" width="900" height="675" alt="Rozmowa w poradni przy stole z warzywami" fetchpriority="high"></div>
+    <div class="ph-zd"><img src="img/zespol-1200.webp" srcset="img/zespol-600.webp 600w, img/zespol-1200.webp 1200w" sizes="38vw" width="1200" height="900" alt="Zespół poradni Przestrzeń Dobrostanu - Joanna Brzezińska, psycholog Dorota Walaśkiewicz i terapeutka Anna" fetchpriority="high"></div>
   </div>
   <svg class="linia" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64C130 58 260 70 380 58c60-6 100-14 150-2C500 40 470 14 492 4c18-8 38 0 44 12 6-12 26-20 44-8 22 14-8 40-50 56 70 8 150 14 240 10 70-3 120-10 160-14"/></svg>
 </section>
@@ -464,6 +468,7 @@ p{margin:0}
     <div class="naglowek" style="display:block">
       <p>W poradni na os. Słonecznej 4 pracuję razem z psychologiem i terapeutką. Nie uważam, że wiem wszystko - tematami, w których nie jestem kompetentna, się nie zajmuję, tylko kieruję do koleżanek. Do nich możesz umówić się także stąd.</p>
     </div>
+    <figure class="zes-zd"><img src="img/zespol-900.webp" srcset="img/zespol-600.webp 600w, img/zespol-900.webp 900w, img/zespol-1200.webp 1200w" sizes="92vw" width="1200" height="900" loading="lazy" alt="Zespół poradni Przestrzeń Dobrostanu - Joanna Brzezińska, psycholog Dorota Walaśkiewicz i terapeutka Anna"></figure>
     <div class="zes">
       <article class="os">
         <span class="mono" aria-hidden="true">D</span>

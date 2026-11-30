@@ -3,9 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
-<title>Konsultacje psychodietetyczne i naturopata Wołomin - Joanna Brzezińska</title>
-<meta name="description" content="Joanna Brzezińska - konsultacje psychodietetyczne, naturopatia i dietetyka TCM w Wołominie. Redukcja masy ciała, zmiana nawyków, zajadanie emocji, jelita i IBS, zaparcia, zmęczenie. Poradnia Przestrzeń Dobrostanu i online. Tel. 501 750 410.">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Psychodietetyk i naturopata Wołomin - Joanna Brzezińska</title>
+<meta name="description" content="Joanna Brzezińska - konsultacje psychodietetyczne, naturopatia i dietetyka TCM w Wołominie i online. Redukcja masy ciała bez sztywnych diet, zmiana nawyków, zajadanie emocji, jelita i IBS, zaparcia, zmęczenie. Tel. 501 750 410.">
+<link rel="canonical" href="https://joannabrzezinska.pl/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Psychodietetyk i naturopata Wołomin - Joanna Brzezińska">
+<meta property="og:description" content="Joanna Brzezińska - konsultacje psychodietetyczne, naturopatia i dietetyka TCM w Wołominie i online. Redukcja masy ciała bez sztywnych diet, zmiana nawyków, zajadanie emocji, jelita i IBS, zaparcia, zmęczenie. Tel. 501 750 410.">
+<meta property="og:image" content="https://joannabrzezinska.pl/img/hero-1600.webp">
 <meta name="theme-color" content="#1E8E78">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="img/hero-m-760.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-760.webp 760w" imagesizes="100vw" media="(max-width:899px)" fetchpriority="high">
@@ -60,8 +66,8 @@ p{margin:0}
 .menu .tel svg{width:18px;height:18px;color:var(--t)}
 .menu .btn{min-height:48px;padding:0 24px;font-size:1rem}
 .burger{display:none}
-@media (max-width:1260px){.menu .tel{display:none}}
-@media (max-width:899px){
+@media (max-width:1440px){.menu .tel{display:none}}
+@media (max-width:1179px){
   .menu{position:fixed;inset:var(--hh) 0 auto 0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:6px 16px 22px;box-shadow:0 22px 30px rgba(12,74,63,.16);border-top:1px solid var(--line);transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;max-height:calc(100svh - var(--hh));overflow:auto}
   .menu.open{opacity:1;transform:none;visibility:visible}
   .menu a{padding:14px 2px;font-size:1.12rem;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
@@ -331,10 +337,91 @@ p{margin:0}
 .wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
 .wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+/* podstrony */
+.ph{background:var(--sz);position:relative;overflow:hidden;padding:clamp(34px,5vw,96px) 0 clamp(54px,6vw,112px)}
+.ph .wrap{position:relative;z-index:1}
+.okr{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 clamp(18px,2vw,30px);padding:0;list-style:none;font-size:.9em;color:var(--mut)}
+.okr li+li::before{content:"";display:inline-block;width:.5em;height:.5em;margin-right:10px;background:var(--lim);border-radius:100% 0 100% 0;vertical-align:.06em}
+.okr a{color:var(--t);text-decoration:none}.okr a:hover{text-decoration:underline}
+.ph h1{font-size:clamp(32px,4.2vw,76px);line-height:1.06;max-width:16em}
+.ph .lead{margin-top:clamp(16px,1.6vw,26px);font-size:clamp(18px,1.25vw,23px);color:#334542;max-width:38em}
+.ph .linia{position:absolute;left:0;right:0;bottom:clamp(10px,2vw,26px);width:100%;height:clamp(40px,5vw,90px);opacity:.9}
+.ph-g{display:grid;gap:40px;align-items:center}
+.ph-zd{display:none}
+@media (min-width:1000px){.ph-g.z{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,5vw,110px)}.ph-zd{display:block;border-radius:4px;overflow:hidden;aspect-ratio:4/3;max-height:480px;background:#dfe6e4;position:relative;z-index:2}.ph-zd img{width:100%;height:100%;object-fit:cover}.art .ok-zd.ma{display:none}}
+.ph+.sek{padding-top:clamp(48px,5vw,100px)}
+/* oferta na glownej */
+.of{list-style:none;margin:0;padding:0;display:grid;gap:clamp(22px,2.2vw,40px)}
+.of a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:#fff;border-radius:4px;overflow:hidden;border-bottom:3px solid var(--t);transition:box-shadow .2s,transform .2s}
+.of a:hover{box-shadow:0 14px 34px rgba(12,74,63,.12);transform:translateY(-2px)}
+.of .wz{display:block;aspect-ratio:4/3;overflow:hidden;background:#dfe6e4}
+.of img{width:100%;height:100%;object-fit:cover}
+.of .tx{padding:clamp(20px,1.8vw,30px);display:flex;flex-direction:column;gap:10px;flex:1}
+.of h3{display:flex;align-items:center;gap:12px}
+.of p{color:var(--mut)}
+.of .dal{margin-top:auto;padding-top:6px;color:var(--t);font-weight:600;display:inline-flex;align-items:center;gap:8px}
+.of .dal svg{width:16px;height:16px;transition:transform .2s}
+.of a:hover .dal svg{transform:translateX(4px)}
+@media (min-width:700px){.of{grid-template-columns:1fr 1fr}}
+@media (min-width:1200px){.of{grid-template-columns:repeat(4,1fr)}}
+.wiecej{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.lk{color:var(--t);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.lk svg{width:16px;height:16px}
+.lk:hover{text-decoration:underline;text-underline-offset:4px}
+/* mocny pas zaproszenia */
+.cta{background:var(--td);color:#D3E6E1;padding:clamp(56px,6vw,120px) 0;position:relative;overflow:hidden}
+.cta .wrap{display:grid;gap:28px;align-items:end;position:relative;z-index:1}
+.cta h2{color:#fff;max-width:14em}
+.cta p{margin-top:16px;max-width:36em;font-size:1.04em}
+.cta .akcje{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
+.cta .ztel{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:600;font-size:1.12rem;text-decoration:none}
+.cta .ztel svg{width:20px;height:20px;color:var(--lim)}
+.cta .linia{position:absolute;left:0;right:0;top:18px;width:100%;height:70px;color:var(--lim);opacity:.5}
+@media (min-width:1000px){.cta .wrap{grid-template-columns:1.2fr .8fr}.cta .akcje{justify-content:flex-end}}
+/* o mnie skrot */
+.oms .portret{width:min(100%,440px)}
+/* blog */
+.wpisy a{text-decoration:none;display:block}
+.wpisy a:hover h3{color:var(--t)}
+.wpisy .data{display:block;margin-top:14px;color:var(--t);font-size:.88em;font-weight:500}
+.wpisy .data+h3{margin-top:6px}
+@media (min-width:900px){.wpisy.dwa{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.art{width:min(var(--w),820px);margin:0 auto}
+.art .ok-zd{margin:0 0 clamp(28px,3vw,48px);border-radius:4px;overflow:hidden;aspect-ratio:4/3;max-width:900px;background:#dfe6e4}
+.art .ok-zd img{width:100%;height:100%;object-fit:cover}
+.art h2{font-size:clamp(25px,2vw,36px);margin:clamp(34px,3vw,52px) 0 14px}
+.art p{margin:0 0 16px;color:#2C3A37}
+.art ul,.art ol{margin:0 0 18px;padding-left:1.2em;color:#2C3A37}
+.art li{margin:6px 0}
+.art li::marker{color:var(--t)}
+.art .wazne{margin:26px 0;padding:20px 24px;background:var(--sz);border-left:3px solid var(--t);border-radius:0 4px 4px 0;color:var(--ink)}
+.art .autor{display:flex;align-items:center;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.art .autor img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.art .autor b{display:block;font:600 1.1rem/1.3 Lora,Georgia,serif;color:var(--td)}
+.art .autor small{color:var(--mut)}
+/* polityka */
+.pp{width:min(var(--w),860px);margin:0 auto}
+.pp h2{font-size:clamp(23px,1.8vw,32px);margin:36px 0 12px}
+.pp p,.pp li{color:#2C3A37}
+.pp p{margin:0 0 14px}
+.pp ul{margin:0 0 16px;padding-left:1.2em}
+/* mapa po zgodzie */
+.mapa .zas b{color:var(--td);font:600 1.1rem/1.3 Lora,Georgia,serif}
+.mapa .zas .btn{min-height:48px}
+/* cookies */
+.cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:560px;background:#fff;border-radius:6px;box-shadow:0 12px 40px rgba(8,53,45,.22);padding:16px 18px;font-size:.92rem;line-height:1.5;color:var(--ink);border-top:3px solid var(--t)}
+.cookies[hidden]{display:none}
+.cookies p{margin:0}
+.cookies a{color:var(--t)}
+.cookies .ak{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px}
+.cookies .btn{min-height:44px;padding:0 18px;font-size:.95rem}
+@media (min-width:700px){.cookies{left:24px;bottom:24px}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://joannabrzezinska.pl/#firma", "name": "Joanna Brzezińska - z uważnością ku zdrowiu", "description": "Konsultacje psychodietetyczne, naturopatia, dietetyka TCM i zielarstwo w Wołominie i online.", "url": "https://joannabrzezinska.pl/", "telephone": "+48501750410", "email": "joannabrzezinska.dietetyk@gmail.com", "image": "https://joannabrzezinska.pl/img/joanna-470.webp", "logo": "https://joannabrzezinska.pl/img/favicon.svg", "priceRange": "180-250 zł", "address": {"@type": "PostalAddress", "streetAddress": "os. Słoneczna 4", "postalCode": "05-200", "addressLocality": "Wołomin", "addressCountry": "PL"}, "areaServed": ["Wołomin", "Kobyłka", "Zielonka", "Radzymin", "Polska (online)"], "sameAs": ["https://www.instagram.com/z_uwaznoscia_ku_zdrowiu/", "https://www.facebook.com/joanna.brzezinska.zuwaznosciakuzdrowiu", "https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy dieta jest jedna dla wszystkich?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Do każdej osoby podchodzę indywidualnie - przed ułożeniem planu żywieniowego zbieram szeroki wywiad żywieniowy i zdrowotny, a stan zdrowia, wiek i płeć wpływają na dobór składników i rozkład posiłków."}}, {"@type": "Question", "name": "Jak przygotować się do analizy składu ciała?", "acceptedAnswer": {"@type": "Answer", "text": "Około 3 godziny przed badaniem nie jedz dużych posiłków, nie pij płynów i nie ćwicz intensywnie. Do pomiaru przystąp z pustym pęcherzem, boso i bez kremu na stopach."}}, {"@type": "Question", "name": "Jak uniknąć efektu jo-jo?", "acceptedAnswer": {"@type": "Answer", "text": "Pracujemy nie tylko nad jadłospisem, ale przede wszystkim nad nawykami, a po redukcji stopniowo rozszerzamy dietę. Zdrowy styl życia zostaje z Tobą na stałe."}}, {"@type": "Question", "name": "Czy mogę robić małe odstępstwa od diety?", "acceptedAnswer": {"@type": "Answer", "text": "Tak - w planie są też słodkie przekąski z nieprzetworzonych składników. Jeśli Twoją słabością są słodycze czy wino, szukamy rozsądnego kompromisu między zachciankami a prawdziwym głodem."}}, {"@type": "Question", "name": "Czy konsultacja online działa tak samo jak w poradni?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, obejmuje ten sam wywiad, rozmowę i zalecenia. Spotykamy się przez wideorozmowę lub telefon, a materiały i plan dostajesz mailem."}}]}]}</script>
 </head>
 <body>
-<a class="skip" href="#podejscie">Przejdź do treści</a>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="znak" viewBox="0 0 744 744"><g fill="none" stroke="#1E8E78" stroke-width="22" stroke-linecap="round"><path d="M185 272C232 150 282 46 322 48c36 3 18 110-30 212C242 368 172 468 100 566"/><path d="M185 272C150 196 92 122 58 136c-28 14-16 122 12 212 28 90 88 190 160 266"/><path d="M95 574 30 670M100 586 50 690M110 594 74 700"/></g><path d="M226 618c10-102 136-186 296-176 84 5 144 58 186 112-66 6-104 46-144 96-62 76-262 70-338-32z" fill="#1E8E78"/><path d="M300 586c96-60 214-74 328-44" fill="none" stroke="#95C63E" stroke-width="12" stroke-linecap="round"/></symbol>
   <symbol id="znak-b" viewBox="0 0 744 744"><g fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"><path d="M185 272C232 150 282 46 322 48c36 3 18 110-30 212C242 368 172 468 100 566"/><path d="M185 272C150 196 92 122 58 136c-28 14-16 122 12 212 28 90 88 190 160 266"/><path d="M95 574 30 670M100 586 50 690M110 594 74 700"/></g><path d="M226 618c10-102 136-186 296-176 84 5 144 58 186 112-66 6-104 46-144 96-62 76-262 70-338-32z" fill="#1E8E78"/><path d="M300 586c96-60 214-74 328-44" fill="none" stroke="#95C63E" stroke-width="12" stroke-linecap="round"/></symbol>
@@ -344,26 +431,25 @@ p{margin:0}
   <symbol id="kal" viewBox="0 0 20 20"><path d="M3.4 5h13.2v11.6H3.4zM3.4 8.6h13.2M7 3v3.4M13 3v3.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="str" viewBox="0 0 20 20"><path d="M7.5 4 13.5 10l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
-
 <header class="top" id="top">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="Joanna Brzezińska - z uważnością ku zdrowiu, początek strony"><svg aria-hidden="true"><use href="#znak"/></svg><span><b>Joanna Brzezińska</b><small>z uważnością ku zdrowiu</small></span></a>
+    <a class="logo" href="index.html" aria-label="Joanna Brzezińska - z uważnością ku zdrowiu, strona główna"><svg aria-hidden="true"><use href="#znak"/></svg><span><b>Joanna Brzezińska</b><small>z uważnością ku zdrowiu</small></span></a>
     <nav class="menu" id="menu" aria-label="Menu główne">
-      <a href="#podejscie">Podejście</a>
-      <a href="#konsultacje">Konsultacje</a>
-      <a href="#terapie">Terapie</a>
-      <a href="#o-mnie">O mnie</a>
-      <a href="#zespol">Zespół</a>
-      <a href="#blog">Blog</a>
-      <a href="#kontakt">Kontakt</a>
+      <a href="konsultacje.html">Konsultacje</a>
+      <a href="diagnostyka.html">Diagnostyka</a>
+      <a href="terapie.html">Terapie</a>
+      <a href="o-mnie.html">O mnie</a>
+      <a href="zespol.html">Zespół</a>
+      <a href="blog.html">Blog</a>
+      <a href="kontakt.html">Kontakt</a>
       <a class="tel" href="tel:+48501750410"><svg aria-hidden="true"><use href="#tel"/></svg>501 750 410</a>
-      <a class="btn" href="#konsultacje">Umów wizytę</a>
+      <a class="btn" href="https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin" target="_blank" rel="noopener">Umów wizytę</a>
     </nav>
     <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="tresc">
 <section class="hero" aria-labelledby="h1">
   <div class="hero-foto">
     <picture>
@@ -377,13 +463,12 @@ p{margin:0}
       <h1 id="h1">Psychodietetyka i&nbsp;naturopatia w&nbsp;Wołominie</h1>
       <p class="lead">Pomagam kobietom schudnąć bez sztywnych diet, zmienić nawyki i&nbsp;wyjść z&nbsp;zajadania emocji, a&nbsp;także uregulować jelita i&nbsp;odzyskać energię. Zioła są częścią tej zmiany. W&nbsp;poradni Przestrzeń Dobrostanu i&nbsp;online.</p>
       <div class="akcje">
-        <a class="btn" href="#konsultacje">Umów konsultację <svg aria-hidden="true"><use href="#str"/></svg></a>
+        <a class="btn" href="konsultacje.html">Umów konsultację <svg aria-hidden="true"><use href="#str"/></svg></a>
         <a class="ztel" href="tel:+48501750410"><svg aria-hidden="true"><use href="#tel"/></svg>501 750 410</a>
       </div>
     </div>
   </div>
 </section>
-
 <section class="sek" id="podejscie" aria-labelledby="h-pod">
   <div class="wrap idea">
     <button class="idea-foto" type="button" data-lb="img/lawenda-960.webp" aria-label="Powiększ zdjęcie: lawenda w dłoniach"><img src="img/lawenda-600.webp" srcset="img/lawenda-600.webp 600w, img/lawenda-960.webp 960w" sizes="(max-width:999px) 92vw, 36vw" width="960" height="1200" loading="lazy" alt="Kobieta w białej sukience trzyma bukiet lawendy na lawendowym polu"></button>
@@ -408,183 +493,36 @@ p{margin:0}
         <li>insulinooporność</li>
         <li>tarczyca</li>
       </ul>
+      <div class="wiecej"><a class="btn" href="konsultacje.html">Konsultacje i cennik <svg aria-hidden="true"><use href="#str"/></svg></a><a class="lk" href="kontakt.html">Kontakt i dojazd <svg aria-hidden="true"><use href="#str"/></svg></a></div>
     </div>
   </div>
 </section>
-
-<section class="sek sek-g" id="konsultacje" aria-labelledby="h-kons">
+<section class="sek sek-g" id="oferta" aria-labelledby="h-of">
   <div class="wrap">
     <div class="naglowek">
-      <h2 id="h-kons">Konsultacje dietetyczne i psychodietetyczne</h2>
-      <p>Kilogramy, które wracają po kolejnej diecie, zajadanie stresu, jelita, zaparcia, insulinooporność albo brak energii. Każda konsultacja to szczegółowy wywiad, spokojna rozmowa bez oceniania i plan, który da się wprowadzić w codzienne życie - bez sztywnego jadłospisu.</p>
+      <h2 id="h-of">W czym mogę Ci pomóc</h2>
+      <p>Konsultacje są sercem mojej pracy. Diagnostyka, zioła i terapie w poradni uzupełniają cały proces zmiany - a w Przestrzeni Dobrostanu pracujemy zespołowo.</p>
     </div>
-    <div class="kons">
-      <article class="kart">
-        <button class="zd" type="button" data-lb="img/stacjonarne-900.webp" aria-label="Powiększ zdjęcie: konsultacja w poradni"><img src="img/stacjonarne-600.webp" srcset="img/stacjonarne-600.webp 600w, img/stacjonarne-900.webp 900w" sizes="(max-width:759px) 92vw, 45vw" width="900" height="675" loading="lazy" alt="Dietetyczka rozmawia z pacjentką przy stole z warzywami"></button>
-        <h3>W poradni w Wołominie</h3>
-        <p>Spotkanie na żywo w spokojnej atmosferze, przy ziołowej herbacie, z analizą masy i składu ciała. Poradnia Przestrzeń Dobrostanu, os. Słoneczna 4, kilka minut od stacji PKP Wołomin Słoneczna.</p>
-        <a class="btn" href="https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#kal"/></svg>Umów przez Booksy</a>
-      </article>
-      <article class="kart">
-        <button class="zd" type="button" data-lb="img/online-900.webp" aria-label="Powiększ zdjęcie: konsultacja online"><img src="img/online-600.webp" srcset="img/online-600.webp 600w, img/online-900.webp 900w" sizes="(max-width:759px) 92vw, 45vw" width="900" height="675" loading="lazy" alt="Kobieta przy laptopie rozmawia przez telefon"></button>
-        <h3>Online, z dowolnego miejsca</h3>
-        <p>Wideorozmowa, telefon i kontakt mailowy - wygodnie dla osób z całej Polski, w elastycznych godzinach. Zalecenia i wsparcie dostajesz przez cały okres zmiany.</p>
-        <a class="btn obr" href="https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#kal"/></svg>Umów przez Booksy</a>
-      </article>
-    </div>
-    <div class="ceny" aria-label="Cennik konsultacji">
-      <div><span>Pierwsza konsultacja<small>1,5 godziny, w poradni lub online</small></span><b>240 zł</b></div>
-      <div><span>Konsultacja kolejna<small>1 godzina, w poradni lub online</small></span><b>180 zł</b></div>
-      <div><span>Analiza składu ciała<small>BMI, WHR, BMR</small></span><b>bezpłatnie</b></div>
-    </div>
-    <div class="etapy">
-      <h3 class="t">Jak przebiega współpraca</h3>
-      <div class="etapy-k">
-        <div><h4>Diagnostyka</h4><ul><li>analiza masy i składu ciała</li><li>wywiad medyczny i żywieniowy</li><li>analiza wyników badań</li><li>wstępne cele dietetyczne</li></ul></div>
-        <div><h4>Plan żywieniowy</h4><ul><li>indywidualny plan żywienia i terapii ziołowej</li><li>komponowanie posiłków i suplementacja</li><li>przykładowe posiłki</li><li>priorytety w pracy nad nawykami</li></ul></div>
-        <div><h4>Wizyta kontrolna</h4><ul><li>co się udało, a co sprawia trudność</li><li>zmiany w wadze, samopoczuciu i dolegliwościach</li><li>umiejętności, które ułatwiają dietę</li><li>cele do kolejnego spotkania</li></ul></div>
-      </div>
-    </div>
-    <div class="io">
-      <img src="img/odznaka.webp" width="600" height="184" loading="lazy" alt="Odznaki: specjalista przyjazny insulinoopornym">
-      <p>Od lat jestem zrzeszona w Fundacji Insulinooporności i mam złotą odznakę specjalisty przyjaznego pacjentom insulinoopornym. Pomogę dostosować dietę i pokonać bariery psychologiczne, które stoją na drodze.</p>
-    </div>
+    <ul class="of">
+      <li><a href="konsultacje.html"><span class="wz"><img src="img/stacjonarne-600.webp" width="600" height="450" loading="lazy" alt="Dietetyczka rozmawia z pacjentką przy stole z warzywami"></span><span class="tx"><h3><span class="lisc"></span>Konsultacje</h3><p>Psychodietetyka, redukcja masy ciała, zmiana nawyków, jelita i insulinooporność. W poradni w Wołominie i online.</p><span class="dal">Więcej <svg aria-hidden="true"><use href="#str"/></svg></span></span></a></li>
+      <li><a href="diagnostyka.html"><span class="wz"><img src="img/talerz-600.webp" width="600" height="400" loading="lazy" alt="Kolorowe warzywa, owoce, orzechy i nasiona na drewnianym stole"></span><span class="tx"><h3><span class="lisc"></span>Diagnostyka</h3><p>Badania dobrane do Twojej sytuacji, bez zlecania na zapas. Bezpłatna analiza składu ciała.</p><span class="dal">Więcej <svg aria-hidden="true"><use href="#str"/></svg></span></span></a></li>
+      <li><a href="terapie.html"><span class="wz"><img src="img/moksa-600.webp" width="600" height="450" loading="lazy" alt="Moksoterapia - tlące się moksy z bylicy nad plecami"></span><span class="tx"><h3><span class="lisc"></span>Terapie</h3><p>Access Bars, moksoterapia, bańki, masaż Kobido i masaż relaksacyjny - chwila dla siebie.</p><span class="dal">Więcej <svg aria-hidden="true"><use href="#str"/></svg></span></span></a></li>
+      <li><a href="zespol.html"><span class="wz"><img src="img/ziola-600.webp" width="600" height="750" loading="lazy" alt="Pęczki suszonych ziół"></span><span class="tx"><h3><span class="lisc"></span>Zespół poradni</h3><p>Psycholog i terapeutka w jednym miejscu - umówisz się także do nich.</p><span class="dal">Więcej <svg aria-hidden="true"><use href="#str"/></svg></span></span></a></li>
+    </ul>
   </div>
 </section>
 
-<section class="sek bad" id="badania" aria-labelledby="h-bad">
-  <div class="wrap bad-g">
-    <div>
-      <h2 id="h-bad">Diagnostyka, gdy naprawdę jest potrzebna</h2>
-      <p class="wst">Nie zlecam badań na zapas. Najpierw rozmawiamy, a jeśli trzeba poznać przyczynę zmęczenia, problemów z jelitami czy wagi, dobieram badanie do Twojej sytuacji. Na podstawie wyników przygotowuję plan żywienia, zioła i suplementację.</p>
-      <svg class="linia" viewBox="0 0 420 40" aria-hidden="true"><path d="M2 26C70 22 120 30 170 22c34-6 50-18 64-18 14 0 16 14 4 22-12 8-26 0-20-10 10-14 50-12 90-6 40 6 70 12 110 8"/></svg>
-      <button class="bad-foto" type="button" data-lb="img/talerz-1000.webp" aria-label="Powiększ zdjęcie: warzywa, owoce i nasiona"><img src="img/talerz-600.webp" srcset="img/talerz-600.webp 600w, img/talerz-1000.webp 1000w" sizes="(max-width:999px) 92vw, 40vw" width="1000" height="667" loading="lazy" alt="Kolorowe warzywa, owoce, orzechy i nasiona na drewnianym stole"></button>
-    </div>
-    <div>
-      <ul class="cennik">
-        <li><b>Diagnostyka Mezatorem Quantum z konsultacją</b><span class="c">250 zł</span><small>Nieinwazyjna analiza w poradni, 1,5 godziny. Po badaniu dostajesz indywidualne zalecenia.</small></li>
-        <li><b>Analiza składu ciała</b><span class="c">bezpłatnie</span><small>Masa mięśniowa, tkanka tłuszczowa, nawodnienie - punkt wyjścia i kontrola postępów.</small></li>
-        <li><b>Mikrobiota jelitowa i stany zapalne</b><span class="c">na zlecenie</span><small>GutFlora, Zonulina, Candida, Helicobacter - gdy dolegliwości jelitowe wracają mimo diety.</small></li>
-        <li><b>Nietolerancje pokarmowe IgG-zależne</b><span class="c">na zlecenie</span><small>Panele FoodTest i FoodPrint.</small></li>
-        <li><b>Analiza pierwiastkowa włosa</b><span class="c">na zlecenie</span><small>Pierwiastki i metale toksyczne, z opisem typu metabolicznego.</small></li>
-        <li><b>Badanie na pasożyty, hormony stresu, witamina D</b><span class="c">na zlecenie</span><small>Dobierane indywidualnie, po rozmowie.</small></li>
-      </ul>
-      <p class="uw">Aktualny koszt badań laboratoryjnych podaję przy zleceniu - ceny laboratoriów często się zmieniają.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sek sek-g" id="terapie" aria-labelledby="h-ter">
-  <div class="wrap">
-    <div class="naglowek">
-      <h2 id="h-ter">Chwila dla siebie - terapie w poradni</h2>
-      <p>Kobietom, które pracują ze mną nad dietą, najczęściej brakuje spowolnienia i rozluźnienia. Dlatego terapie uzupełniają konsultacje - pomagają odpocząć, wyciszyć układ nerwowy i poczuć się zaopiekowaną. Można przyjść także tylko na terapię.</p>
-    </div>
-    <div class="ter-pas">
-      <ul class="ter" id="ter">
-        <li>
-          <div class="gal">
-            <div class="gal-tor">
-              <button type="button" data-lb="img/bars1-900.webp" aria-label="Powiększ zdjęcie: sesja Access Bars 1"><img src="img/bars1-600.webp" srcset="img/bars1-600.webp 600w, img/bars1-900.webp 900w" sizes="(max-width:699px) 84vw, (max-width:1023px) 46vw, 30vw" width="900" height="675" loading="lazy" alt="Sesja Access Bars - delikatny dotyk punktów na głowie"></button>
-              <button type="button" data-lb="img/bars2-900.webp" aria-label="Powiększ zdjęcie: sesja Access Bars 2"><img src="img/bars2-600.webp" srcset="img/bars2-600.webp 600w, img/bars2-900.webp 900w" sizes="(max-width:699px) 84vw, (max-width:1023px) 46vw, 30vw" width="900" height="675" loading="lazy" alt="Odprężona kobieta podczas sesji Access Bars"></button>
-              <button type="button" data-lb="img/bars4-900.webp" aria-label="Powiększ zdjęcie: sesja Access Bars 4"><img src="img/bars4-600.webp" srcset="img/bars4-600.webp 600w, img/bars4-900.webp 900w" sizes="(max-width:699px) 84vw, (max-width:1023px) 46vw, 30vw" width="900" height="675" loading="lazy" alt="Spokojne morze o wschodzie słońca"></button>
-            </div>
-            <button class="st p" type="button" aria-label="Poprzednie zdjęcie"><svg style="transform:scaleX(-1)"><use href="#str"/></svg></button>
-            <button class="st n" type="button" aria-label="Następne zdjęcie"><svg><use href="#str"/></svg></button>
-            <span class="licz">1 / 3</span>
-          </div>
-          <h3>Access Bars <span class="c">250 zł</span></h3>
-          <p class="czas">sesja 1,5 godziny</p>
-          <p>Delikatny dotyk 32 punktów na głowie. Pomaga rozładować napięcie i stres, wspiera głęboki relaks i lepszy sen - dla dorosłych, dzieci i seniorów.</p>
-        </li>
-        <li>
-          <div class="gal"><div class="gal-tor"><button type="button" data-lb="img/moksa-900.webp" aria-label="Powiększ zdjęcie: moksoterapia"><img src="img/moksa-600.webp" srcset="img/moksa-600.webp 600w, img/moksa-900.webp 900w" sizes="(max-width:699px) 84vw, (max-width:1023px) 46vw, 30vw" width="900" height="675" loading="lazy" alt="Moksoterapia - tlące się moksy z bylicy nad plecami"></button></div></div>
-          <h3>Moksoterapia <span class="c">150 zł</span></h3>
-          <p class="czas">55 minut</p>
-          <p>Metoda Tradycyjnej Medycyny Chińskiej: ogrzewanie wybranych punktów ciała tlącą się bylicą. Rozluźnia napięcia, rozgrzewa i głęboko relaksuje.</p>
-        </li>
-        <li>
-          <div class="gal"><div class="gal-tor"><button type="button" data-lb="img/banki-900.webp" aria-label="Powiększ zdjęcie: bańki"><img src="img/banki-600.webp" srcset="img/banki-600.webp 600w, img/banki-900.webp 900w" sizes="(max-width:699px) 84vw, (max-width:1023px) 46vw, 30vw" width="900" height="675" loading="lazy" alt="Ilustracja: dłoń z płomieniem przy szklanych bańkach"></button></div></div>
-          <h3>Bańki <span class="c">od 150 zł</span></h3>
-          <p class="czas">bańka ogniowa 45 minut - 150 zł, masaż pleców bańką szklaną 1,5 godziny - 220 zł</p>
-          <p>Jedna z najstarszych metod TCM: pobudza krążenie i rozprasza zastoje. Masaż bańką szklaną rozluźnia spięte plecy i przywraca lekkość.</p>
-        </li>
-        <li>
-          <div class="gal"><div class="gal-tor"><button type="button" data-lb="img/bars3-900.webp" aria-label="Powiększ zdjęcie: masaż twarzy Kobido"><img src="img/bars3-600.webp" srcset="img/bars3-600.webp 600w, img/bars3-900.webp 900w" sizes="(max-width:699px) 84vw, (max-width:1023px) 46vw, 30vw" width="900" height="675" loading="lazy" alt="Masaż twarzy - dłonie terapeutki na czole i skroniach"></button></div></div>
-          <h3>Masaż Kobido <span class="c">250 zł</span></h3>
-          <p class="czas">1,5 godziny, z elementami chińskich technik masażu</p>
-          <p>Japoński masaż twarzy połączony z technikami chińskiego masażu. Rozluźnia napięte mięśnie twarzy, poprawia ukrwienie i koloryt skóry, a przy okazji wycisza głowę.</p>
-        </li>
-        <li>
-          <div class="gal"><div class="gal-tor"><button type="button" data-lb="img/relaks-900.webp" aria-label="Powiększ zdjęcie: masaż relaksacyjny"><img src="img/relaks-600.webp" srcset="img/relaks-600.webp 600w, img/relaks-900.webp 900w" sizes="(max-width:699px) 84vw, (max-width:1023px) 46vw, 30vw" width="900" height="675" loading="lazy" alt="Kobieta z zamkniętymi oczami, odprężona"></button></div></div>
-          <h3>Masaż relaksacyjny całego ciała <span class="c">250 zł</span></h3>
-          <p class="czas">1,5 godziny, z aromaterapią</p>
-          <p>Spokojny masaż całego ciała z olejkami eterycznymi. Dla kobiet, które potrzebują po prostu zatrzymać się, odetchnąć i odpocząć od codziennego biegu.</p>
-        </li>
-      </ul>
-    </div>
-    <div class="pas-nav" aria-hidden="true">
-      <span class="licz" id="tlicz">1 / 5</span>
-      <span class="str"><button type="button" id="tp" tabindex="-1" aria-label="Poprzednia terapia"><svg style="transform:scaleX(-1)"><use href="#str"/></svg></button><button type="button" id="tn" tabindex="-1" aria-label="Następna terapia"><svg><use href="#str"/></svg></button></span>
-    </div>
-  </div>
-</section>
-
-<section class="sek" id="o-mnie" aria-labelledby="h-om">
+<section class="sek oms" id="o-mnie" aria-labelledby="h-om">
   <div class="wrap om">
     <div class="portret">
-      <button type="button" data-lb="img/joanna-470.webp" aria-label="Powiększ zdjęcie: Joanna Brzezińska"><img src="img/joanna-470.webp" width="470" height="580" loading="lazy" alt="Joanna Brzezińska w kapeluszu, wśród chabrów"></button>
+      <img src="img/joanna-470.webp" width="470" height="580" loading="lazy" alt="Joanna Brzezińska w kapeluszu, wśród chabrów" style="border-radius:4px;width:100%;aspect-ratio:470/580;object-fit:cover;position:relative;z-index:1">
       <svg class="linia" viewBox="0 0 520 640" preserveAspectRatio="none" aria-hidden="true"><path d="M60 14C200 6 380 4 506 18c8 160 10 380-2 600-150 14-330 14-480 6M24 618C14 470 10 300 16 150c2-50 6-100 8-130"/></svg>
     </div>
     <div>
       <h2 id="h-om">Joanna Brzezińska</h2>
-      <p class="wst">Z natury jestem raczej opiekunką niż ekspertką zza biurka - choć bez solidnej wiedzy nie da się robić tego, co robię. Najpierw tylko dla siebie odkryłam, jak wielki wpływ na samopoczucie i zdrowie ma to, co jemy, a potem przyszły zioła, naturopatia i praca z emocjami.</p>
-      <p class="wst">To, co polecam, sprawdzam najpierw na sobie. Codziennie praktykuję jogę, kocham być w naturze, a wiosną i latem zbieram i przetwarzam zioła - na własny użytek i na herbatki, którymi częstuję kobiety w poradni. Rozumiem, jak trudno zmienić nawyki w zabieganym życiu, dlatego wspieram na każdym etapie tej zmiany.</p>
-      <ul class="kwal">
-        <li><b>Psychodietetyka</b> - studia podyplomowe, Uniwersytet SWPS</li>
-        <li><b>Mistrz naturopatii</b></li>
-        <li><b>Zielarstwo i fitoterapia</b></li>
-        <li><b>Dietetyka Tradycyjnej Medycyny Chińskiej</b></li>
-        <li><b>Studium Dialogu Motywującego</b></li>
-        <li><b>Przeszkolenie w terapiach</b> - moksoterapia, bańki, masaż Kobido z elementami chińskiego masażu twarzy, Access Bars</li>
-      </ul>
-      <h3>Dyplomy i certyfikaty</h3>
-      <div class="dyp">
-        <button type="button" data-lb="img/dyp-swps-1100.webp" aria-label="Powiększ: świadectwo studiów podyplomowych z psychodietetyki"><img src="img/dyp-swps-360.webp" width="360" height="504" loading="lazy" alt="Świadectwo ukończenia studiów podyplomowych Psychodietetyka, Uniwersytet SWPS"></button>
-        <button type="button" data-lb="img/dyp-tcm-1100.webp" aria-label="Powiększ: dyplom dietetyki TCM"><img src="img/dyp-tcm-360.webp" width="360" height="504" loading="lazy" alt="Dyplom - dietetyka Tradycyjnej Medycyny Chińskiej"></button>
-        <button type="button" data-lb="img/dyp-dm-1100.webp" aria-label="Powiększ: certyfikat Studium Dialogu Motywującego"><img src="img/dyp-dm-360.webp" width="360" height="504" loading="lazy" alt="Certyfikat Studium Dialogu Motywującego, Polskie Towarzystwo Dialogu Motywującego"></button>
-        <button type="button" data-lb="img/dyp-ziel1-1100.webp" aria-label="Powiększ: świadectwo z zielarstwa"><img src="img/dyp-ziel1-360.webp" width="360" height="504" loading="lazy" alt="Świadectwo - zielarstwo i fitoterapia"></button>
-        <button type="button" data-lb="img/dyp-ziel2-1100.webp" aria-label="Powiększ: certyfikat z zielarstwa"><img src="img/dyp-ziel2-360.webp" width="360" height="504" loading="lazy" alt="Certyfikat - kurs zielarski"></button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sek sek-g" id="zespol" aria-labelledby="h-zes">
-  <div class="wrap">
-    <div class="naglowek">
-      <h2 id="h-zes">Przestrzeń Dobrostanu - pracujemy zespołowo</h2>
-      <p>W poradni na os. Słonecznej 4 pracuję razem z psychologiem i terapeutką. Nie uważam, że wiem wszystko - tematami, w których nie jestem kompetentna, się nie zajmuję, tylko kieruję do koleżanek. Do nich możesz umówić się także stąd.</p>
-    </div>
-    <div class="zes">
-      <article class="os">
-        <span class="mono" aria-hidden="true">D</span>
-        <div>
-          <h3>Dorota Walaśkiewicz</h3>
-          <p class="rola">psycholog</p>
-          <p>Psychoterapia, psychologia kryzysu i wsparcie seniorów. Pomaga przy bezsenności, lękach, depresji, stresie pourazowym i dolegliwościach psychosomatycznych. Przyjmuje dorosłych i dzieci, w poradni i online.</p>
-          <a class="btn" href="https://www.znanylekarz.pl/profil/dorota-walaskiewicz" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#kal"/></svg>Kalendarz Pani Doroty</a>
-        </div>
-      </article>
-      <article class="os">
-        <span class="mono" aria-hidden="true">A</span>
-        <div>
-          <h3>Anna</h3>
-          <p class="rola">terapia czaszkowo-krzyżowa</p>
-          <p>Delikatna terapia manualna, która pomaga rozluźnić napięcia w ciele i wyciszyć układ nerwowy. Pełny opis, zdjęcie i link do zapisów uzupełnię, gdy dostanę materiały.</p>
-          <a class="btn obr" href="#kontakt">Zapytaj o termin</a>
-        </div>
-      </article>
+      <p class="wst">Z natury jestem raczej opiekunką niż ekspertką zza biurka - choć bez solidnej wiedzy nie da się robić tego, co robię. Psychodietetykę ukończyłam na Uniwersytecie SWPS, jestem mistrzem naturopatii, zielarką-fitoterapeutką i dietetykiem Tradycyjnej Medycyny Chińskiej.</p>
+      <p class="wst">To, co polecam, sprawdzam najpierw na sobie. Codziennie praktykuję jogę, a wiosną i latem zbieram zioła - na herbatki, którymi częstuję kobiety w poradni.</p>
+      <div class="wiecej"><a class="btn" href="o-mnie.html">Poznaj mnie bliżej <svg aria-hidden="true"><use href="#str"/></svg></a><a class="lk" href="zespol.html">Zespół Przestrzeni Dobrostanu <svg aria-hidden="true"><use href="#str"/></svg></a></div>
     </div>
   </div>
 </section>
@@ -592,15 +530,11 @@ p{margin:0}
 <section class="sek" id="blog" aria-labelledby="h-blog">
   <div class="wrap">
     <div class="naglowek">
-      <h2 id="h-blog">Blog - o jedzeniu, ziołach i równowadze</h2>
-      <p>Krótkie, praktyczne wpisy o tym, z czym najczęściej przychodzą do mnie kobiety. Pomagają też nowym osobom z okolic Wołomina trafić na stronę z Google.</p>
+      <h2 id="h-blog">Z bloga</h2>
+      <p>Praktyczne wpisy o tym, z czym najczęściej przychodzą do mnie kobiety: jelita, insulinooporność, nawyki i zioła.</p>
     </div>
-    <ul class="wpisy">
-      <li><span class="wz"><img src="img/blog-jelita-600.webp" srcset="img/blog-jelita-600.webp 600w, img/blog-jelita-900.webp 900w" sizes="(max-width:699px) 84vw, 30vw" width="900" height="675" loading="lazy" alt="Świeża bazylia i zioła w doniczkach"></span><h3>Jelito drażliwe - od czego zacząć zmianę jadłospisu</h3><p>Trzy pierwsze kroki, które możesz zrobić jeszcze przed wizytą.</p></li>
-      <li><span class="wz"><img src="img/blog-io-600.webp" srcset="img/blog-io-600.webp 600w, img/blog-io-900.webp 900w" sizes="(max-width:699px) 84vw, 30vw" width="900" height="675" loading="lazy" alt="Gałązki tymianku, cytryna i woda z cytryną"></span><h3>Insulinooporność i stres - dlaczego sama dieta nie wystarcza</h3><p>Jak napięcie i sen wpływają na poziom cukru i apetyt.</p></li>
-      <li><span class="wz"><img src="img/blog-herbatki-600.webp" srcset="img/blog-herbatki-600.webp 600w, img/blog-herbatki-900.webp 900w" sizes="(max-width:699px) 84vw, 30vw" width="900" height="675" loading="lazy" alt="Ziołowa herbata, imbir i przyprawy na łyżeczkach"></span><h3>Herbatki z własnych zbiorów - co parzę w poradni</h3><p>Zioła na jesienne wieczory, trawienie i spokojny sen.</p></li>
-    </ul>
-    <p class="uw2">Przykładowe tematy - pierwsze wpisy przygotujemy razem ze stroną, a kolejne będą dochodzić regularnie.</p>
+    <ul class="wpisy dwa"><li><a href="blog-jelito-drazliwe-zaparcia-od-czego-zaczac.html"><span class="wz"><img src="img/blog-jelita-600.webp" srcset="img/blog-jelita-600.webp 600w, img/blog-jelita-900.webp 900w" sizes="(max-width:899px) 78vw, 45vw" width="900" height="675" loading="lazy" alt="Świeża bazylia i zioła w doniczkach"></span><h3>Jelito drażliwe i zaparcia - od czego zacząć zmianę jadłospisu</h3><p>Pierwsze kroki, które możesz zrobić jeszcze przed wizytą - spokojnie i bez rewolucji w kuchni.</p></a></li><li><a href="blog-insulinoopornosc-i-stres.html"><span class="wz"><img src="img/blog-io-600.webp" srcset="img/blog-io-600.webp 600w, img/blog-io-900.webp 900w" sizes="(max-width:899px) 78vw, 45vw" width="900" height="675" loading="lazy" alt="Gałązki tymianku, cytryna i woda z cytryną"></span><h3>Insulinooporność i stres - dlaczego sama dieta nie wystarcza</h3><p>Jak napięcie, sen i emocje wpływają na poziom cukru i apetyt - i co z tym zrobić na co dzień.</p></a></li></ul>
+    <div class="wiecej"><a class="lk" href="blog.html">Wszystkie wpisy <svg aria-hidden="true"><use href="#str"/></svg></a></div>
   </div>
 </section>
 
@@ -618,65 +552,39 @@ p{margin:0}
     </div>
   </div>
 </section>
-
-<section class="sek" id="kontakt" aria-labelledby="h-kontakt">
-  <div class="wrap kontakt">
+<section class="cta" aria-labelledby="h-cta">
+  <svg class="linia" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C150 34 300 46 450 36c50-4 80-16 100-24 16-6 30 2 26 14-4 10-20 10-24 0 30 18 120 22 220 20 90-2 160-8 228-6"/></svg>
+  <div class="wrap">
     <div>
-      <h2 id="h-kontakt">Umów wizytę w Wołominie lub online</h2>
-      <p class="op">Zadzwoń, napisz albo zarezerwuj termin przez Booksy. Jeśli masz pytania przed pierwszą wizytą - chętnie odpowiem.</p>
-      <div class="dane">
-        <a href="tel:+48501750410"><span class="ik"><svg aria-hidden="true"><use href="#tel"/></svg></span><span><small>Telefon</small><b>501 750 410</b></span></a>
-        <a href="mailto:joannabrzezinska.dietetyk@gmail.com"><span class="ik"><svg aria-hidden="true"><use href="#mail"/></svg></span><span><small>E-mail</small><b>joannabrzezinska.dietetyk@gmail.com</b></span></a>
-        <div class="adr"><span class="ik"><svg aria-hidden="true"><use href="#pin"/></svg></span><span><small>Poradnia Przestrzeń Dobrostanu</small><b>os. Słoneczna 4, Wołomin</b><small>niedaleko stacji PKP Wołomin Słoneczna</small></span></div>
-      </div>
-      <div class="akcje">
-        <a class="btn" href="https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#kal"/></svg>Zarezerwuj przez Booksy</a>
-        <span class="soc"><a href="https://www.instagram.com/z_uwaznoscia_ku_zdrowiu/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/joanna.brzezinska.zuwaznosciakuzdrowiu" target="_blank" rel="noopener">Facebook</a></span>
-      </div>
-      <div class="mapa" id="mapa">
-        <iframe src="https://www.google.com/maps?q=os.+S%C5%82oneczna+4,+05-200+Wo%C5%82omin&amp;z=16&amp;output=embed" title="Mapa dojazdu: os. Słoneczna 4, Wołomin" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
+      <h2 id="h-cta">Umów wizytę w Wołominie lub online</h2>
+      <p>Zadzwoń, napisz albo zarezerwuj termin przez Booksy. Jeśli masz pytania przed pierwszą wizytą - chętnie odpowiem.</p>
     </div>
-    <form class="form" id="form" novalidate>
-      <h3>Napisz do mnie</h3>
-      <div class="pola">
-        <div class="dwa">
-          <label>Imię i nazwisko<input name="imie" autocomplete="name" required></label>
-          <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
-        </div>
-        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
-        <label>Temat
-          <select name="temat">
-            <option>Konsultacja w poradni</option><option>Konsultacja online</option><option>Diagnostyka</option><option>Terapie: Kobido, masaż, moksoterapia, bańki, Access Bars</option><option>Inne pytanie</option>
-          </select>
-        </label>
-        <label>Wiadomość<textarea name="tresc" placeholder="Z czym chcesz przyjść, jakie masz pytania"></textarea></label>
-        <button class="btn" type="submit">Wyślij wiadomość</button>
-        <p class="info">Podaj telefon, a oddzwonię. Odpowiadam też na adres e-mail z formularza.</p>
-        <p class="ok" role="status">Dziękuję - po wdrożeniu strony wiadomość trafi na joannabrzezinska.dietetyk@gmail.com.</p>
-      </div>
-    </form>
+    <div class="akcje">
+      <a class="btn jas" href="https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#kal"/></svg>Zarezerwuj przez Booksy</a>
+      <a class="ztel" href="tel:+48501750410"><svg aria-hidden="true"><use href="#tel"/></svg>501 750 410</a>
+    </div>
   </div>
 </section>
+
 </main>
 
 <footer class="stopka">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="Joanna Brzezińska - początek strony"><svg aria-hidden="true"><use href="#znak-b"/></svg><span><b>Joanna Brzezińska</b><small>z uważnością ku zdrowiu</small></span></a>
+    <a class="logo" href="index.html" aria-label="Joanna Brzezińska - strona główna"><svg aria-hidden="true"><use href="#znak-b"/></svg><span><b>Joanna Brzezińska</b><small>z uważnością ku zdrowiu</small></span></a>
     <div>
       <h4>Kontakt</h4>
       <ul><li><a href="tel:+48501750410">501 750 410</a></li><li><a href="mailto:joannabrzezinska.dietetyk@gmail.com">E-mail</a></li><li>os. Słoneczna 4, Wołomin</li></ul>
     </div>
     <div>
-      <h4>Strona</h4>
-      <ul><li><a href="#konsultacje">Konsultacje</a></li><li><a href="#terapie">Terapie</a></li><li><a href="#zespol">Zespół</a></li><li><a href="#blog">Blog</a></li></ul>
+      <h4>Oferta</h4>
+      <ul><li><a href="konsultacje.html">Konsultacje</a></li><li><a href="diagnostyka.html">Diagnostyka</a></li><li><a href="terapie.html">Terapie</a></li><li><a href="zespol.html">Zespół</a></li><li><a href="blog.html">Blog</a></li></ul>
     </div>
     <div>
       <h4>Obserwuj</h4>
       <ul><li><a href="https://www.instagram.com/z_uwaznoscia_ku_zdrowiu/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/joanna.brzezinska.zuwaznosciakuzdrowiu" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin" target="_blank" rel="noopener">Booksy</a></li></ul>
     </div>
     <div class="dol">
-      <span>&copy; <span id="rok">2026</span> Joanna Brzezińska - konsultacje psychodietetyczne, naturopatia, dietetyka TCM</span>
+      <span>&copy; <span id="rok">2026</span> Joanna Brzezińska - konsultacje psychodietetyczne, naturopatia, dietetyka TCM &middot; <a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
       <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=joannabrzezinska.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
     </div>
   </div>
@@ -684,7 +592,7 @@ p{margin:0}
 
 <div class="pasek" id="pasek">
   <a class="btn obr" href="tel:+48501750410"><svg aria-hidden="true"><use href="#tel"/></svg>Zadzwoń</a>
-  <a class="btn" href="#konsultacje">Umów wizytę</a>
+  <a class="btn" href="https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin" target="_blank" rel="noopener">Umów wizytę</a>
 </div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Powiększone zdjęcie">
@@ -694,62 +602,11 @@ p{margin:0}
   <button class="pop" type="button" aria-label="Poprzednie zdjęcie"><svg style="transform:scaleX(-1)"><use href="#str"/></svg></button>
   <button class="nas" type="button" aria-label="Następne zdjęcie"><svg><use href="#str"/></svg></button>
 </div>
-
-<script>
-(function(){
-var d=document,top=d.getElementById('top'),menu=d.getElementById('menu'),bg=d.querySelector('.burger'),pasek=d.getElementById('pasek'),hero=d.querySelector('.hero'),kontaktWidoczny=false;
-d.getElementById('rok').textContent=new Date().getFullYear();
-function sc(){var y=window.scrollY;top.classList.toggle('sc',y>4);pasek.classList.toggle('on',y>hero.offsetHeight*.6&&!kontaktWidoczny)}
-window.addEventListener('scroll',sc,{passive:true});sc();
-function zamknij(){menu.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.setAttribute('aria-label','Otwórz menu')}
-bg.addEventListener('click',function(){var o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
-menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',zamknij)});
-d.addEventListener('keydown',function(e){if(e.key==='Escape')zamknij()});
-var linki={};menu.querySelectorAll('a[href^="#"]:not(.btn)').forEach(function(a){linki[a.getAttribute('href').slice(1)]=a});
-var mapa=d.getElementById('mapa');
-if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){var id=e.target.id,a=linki[id];if(id==='kontakt'){kontaktWidoczny=e.isIntersecting;sc()}if(!a)return;if(e.isIntersecting){for(var k in linki)linki[k].classList.remove('on');a.classList.add('on')}})},{rootMargin:'-45% 0px -50% 0px'});
-  ['podejscie','konsultacje','badania','terapie','o-mnie','zespol','blog','faq','kontakt'].forEach(function(id){io.observe(d.getElementById(id))});
-}else{wczytajMape()}
-function wczytajMape(){if(mapa.querySelector('iframe'))return;var f=d.createElement('iframe');f.src=mapa.getAttribute('data-src');f.title='Mapa dojazdu: os. Słoneczna 4, Wołomin';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';mapa.appendChild(f)}
-/* przeciaganie mysza dla pasow */
-function przeciagaj(el,poKoncu){var drag=null,moved=false;
-  el.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||el.scrollWidth<=el.clientWidth+2)return;drag={x:e.clientX,s:el.scrollLeft};moved=false;el.style.scrollSnapType='none';e.preventDefault()});
-  window.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-drag.x;if(Math.abs(dx)>5)moved=true;el.scrollLeft=drag.s-dx});
-  window.addEventListener('pointerup',function(){if(!drag)return;drag=null;el.style.scrollSnapType='';poKoncu&&poKoncu()});
-  el.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
-}
-/* galerie w kartach */
-d.querySelectorAll('.gal').forEach(function(g){var t=g.querySelector('.gal-tor'),n=t.children.length,l=g.querySelector('.licz'),p=g.querySelector('.st.p'),nx=g.querySelector('.st.n');
-  if(n<2){if(p)p.remove();if(nx)nx.remove();if(l)l.remove();return}
-  function i(){return Math.round(t.scrollLeft/t.clientWidth)}
-  function upd(){var k=i();l.textContent=(k+1)+' / '+n;p.disabled=k<=0;nx.disabled=k>=n-1}
-  function go(k){t.scrollTo({left:Math.max(0,Math.min(n-1,k))*t.clientWidth,behavior:'smooth'})}
-  t.addEventListener('scroll',function(){requestAnimationFrame(upd)},{passive:true});
-  p.addEventListener('click',function(e){e.stopPropagation();go(i()-1)});nx.addEventListener('click',function(e){e.stopPropagation();go(i()+1)});
-  przeciagaj(t,function(){go(i())});upd();
-});
-/* pas terapii na telefonie */
-var k=d.getElementById('ter'),licz=d.getElementById('tlicz'),kp=d.getElementById('tp'),kn=d.getElementById('tn');
-function kw(){return k.children[0].getBoundingClientRect().width+14}
-function upd2(){var n=k.children.length,end=k.scrollLeft+k.clientWidth>=k.scrollWidth-4,i=Math.min(n-1,Math.round(k.scrollLeft/kw()));licz.textContent=(end?n:i+1)+' / '+n;kp.disabled=k.scrollLeft<4;kn.disabled=end}
-k.addEventListener('scroll',function(){requestAnimationFrame(upd2)},{passive:true});
-kp.addEventListener('click',function(){k.scrollBy({left:-kw(),behavior:'smooth'})});kn.addEventListener('click',function(){k.scrollBy({left:kw(),behavior:'smooth'})});upd2();
-d.querySelectorAll('.dyp').forEach(function(x){przeciagaj(x)});
-/* lightbox */
-var lb=d.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p'),zd=[].slice.call(d.querySelectorAll('[data-lb]')),cur=0,last=null;
-function pokaz(i){cur=(i+zd.length)%zd.length;var b=zd[cur],im=b.querySelector('img');li.src=im.currentSrc||im.src;li.alt=im.alt;lp.textContent=im.alt+'  ('+(cur+1)+' / '+zd.length+')';var big=b.getAttribute('data-lb');setTimeout(function(){if(zd[cur]===b){var t=new Image();t.onload=function(){if(zd[cur]===b)li.src=big};t.src=big}},180)}
-zd.forEach(function(b,i){b.addEventListener('click',function(){last=b;pokaz(i);lb.classList.add('on');d.body.style.overflow='hidden';lb.querySelector('.zam').focus()})});
-function lbz(){lb.classList.remove('on');d.body.style.overflow='';if(last)last.focus()}
-lb.querySelector('.zam').addEventListener('click',lbz);
-lb.querySelector('.pop').addEventListener('click',function(e){e.stopPropagation();pokaz(cur-1)});
-lb.querySelector('.nas').addEventListener('click',function(e){e.stopPropagation();pokaz(cur+1)});
-lb.addEventListener('click',function(e){if(e.target===lb)lbz()});
-d.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbz();if(e.key==='ArrowLeft')pokaz(cur-1);if(e.key==='ArrowRight')pokaz(cur+1)});
-var tx=null;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
-lb.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)pokaz(cur+(dx<0?1:-1));tx=null});
-d.getElementById('form').addEventListener('submit',function(e){e.preventDefault();this.classList.add('wyslano')});
-})();
-</script>
+<div class="cookies" id="cookies" role="region" aria-label="Pliki cookies" hidden>
+  <p>Strona używa niezbędnych plików cookies. Mapa Google może zapisywać własne pliki cookies - wczytam ją tylko za Twoją zgodą. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</p>
+  <div class="ak"><button class="btn" type="button" data-zgoda="tak">Akceptuję</button><button class="btn obr" type="button" data-zgoda="nie">Tylko niezbędne</button></div>
+</div>
+<script>try{if(!localStorage.getItem('zgoda'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}</script>
+<script src="js/strona.js" defer></script>
 </body>
 </html>

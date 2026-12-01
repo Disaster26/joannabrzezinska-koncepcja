@@ -336,6 +336,13 @@ p{margin:0}
 .wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
 
+.por{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (min-width:900px){.por{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}}
+.por button{display:block;width:100%;border:0;padding:0;background:#dfe6e4;cursor:zoom-in;border-radius:4px;overflow:hidden;aspect-ratio:2/3}
+.por img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.por button:hover img{transform:scale(1.03)}
+.om h3:first-of-type{margin-top:30px}
+.om h3+.kwal{margin-top:16px}
 /* podstrony */
 .ph{background:var(--sz);position:relative;overflow:hidden;padding:clamp(34px,5vw,96px) 0 clamp(54px,6vw,112px)}
 .ph .wrap{position:relative;z-index:1}
@@ -420,7 +427,7 @@ p{margin:0}
 .cookies .btn{min-height:44px;padding:0 18px;font-size:.95rem}
 @media (min-width:700px){.cookies{left:24px;bottom:24px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://joannabrzezinska.pl/#firma", "name": "Joanna Brzezińska - z uważnością ku zdrowiu", "description": "Konsultacje psychodietetyczne, naturopatia, dietetyka TCM i zielarstwo w Wołominie i online.", "url": "https://joannabrzezinska.pl/", "telephone": "+48501750410", "email": "joannabrzezinska.dietetyk@gmail.com", "image": "https://joannabrzezinska.pl/img/joanna-470.webp", "logo": "https://joannabrzezinska.pl/img/favicon.svg", "priceRange": "180-250 zł", "address": {"@type": "PostalAddress", "streetAddress": "os. Słoneczna 4", "postalCode": "05-200", "addressLocality": "Wołomin", "addressCountry": "PL"}, "areaServed": ["Wołomin", "Kobyłka", "Zielonka", "Radzymin", "Polska (online)"], "sameAs": ["https://www.instagram.com/z_uwaznoscia_ku_zdrowiu/", "https://www.facebook.com/joanna.brzezinska.zuwaznosciakuzdrowiu", "https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://joannabrzezinska.pl/"}, {"@type": "ListItem", "position": 2, "name": "O mnie", "item": "https://joannabrzezinska.pl/o-mnie/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://joannabrzezinska.pl/#firma", "name": "Joanna Brzezińska - z uważnością ku zdrowiu", "description": "Konsultacje psychodietetyczne, naturopatia, dietetyka TCM i zielarstwo w Wołominie i online.", "url": "https://joannabrzezinska.pl/", "telephone": "+48501750410", "email": "joannabrzezinska.dietetyk@gmail.com", "image": "https://joannabrzezinska.pl/img/jb-portret-940.webp", "logo": "https://joannabrzezinska.pl/img/favicon.svg", "priceRange": "180-250 zł", "address": {"@type": "PostalAddress", "streetAddress": "os. Słoneczna 4", "postalCode": "05-200", "addressLocality": "Wołomin", "addressCountry": "PL"}, "areaServed": ["Wołomin", "Kobyłka", "Zielonka", "Radzymin", "Polska (online)"], "sameAs": ["https://www.instagram.com/z_uwaznoscia_ku_zdrowiu/", "https://www.facebook.com/joanna.brzezinska.zuwaznosciakuzdrowiu", "https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://joannabrzezinska.pl/"}, {"@type": "ListItem", "position": 2, "name": "O mnie", "item": "https://joannabrzezinska.pl/o-mnie/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#tresc">Przejdź do treści</a>
@@ -459,25 +466,26 @@ p{margin:0}
       <h1 id="h1">O mnie</h1>
       <p class="lead">Opiekunka z solidną wiedzą: psychodietetyka, naturopatia, zioła i dietetyka Tradycyjnej Medycyny Chińskiej - połączone w jedną, uważną drogę do zdrowia.</p>
     </div>
-    <div class="ph-zd"><img src="img/lawenda-960.webp" srcset="img/lawenda-600.webp 600w, img/lawenda-960.webp 960w" sizes="38vw" width="960" height="1200" alt="Kobieta w białej sukience trzyma bukiet lawendy" fetchpriority="high"></div>
+    <div class="ph-zd"><img src="img/jb-poradnia-1200.webp" srcset="img/jb-poradnia-600.webp 600w, img/jb-poradnia-1200.webp 1200w" sizes="38vw" width="1200" height="900" alt="Joanna Brzezińska w poradni Przestrzeń Dobrostanu" fetchpriority="high"></div>
   </div>
   <svg class="linia" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64C130 58 260 70 380 58c60-6 100-14 150-2C500 40 470 14 492 4c18-8 38 0 44 12 6-12 26-20 44-8 22 14-8 40-50 56 70 8 150 14 240 10 70-3 120-10 160-14"/></svg>
 </section>
 <section class="sek" id="o-mnie" aria-labelledby="h-om">
   <div class="wrap om">
     <div class="portret">
-      <button type="button" data-lb="img/joanna-470.webp" aria-label="Powiększ zdjęcie: Joanna Brzezińska"><img src="img/joanna-470.webp" width="470" height="580" loading="lazy" alt="Joanna Brzezińska w kapeluszu, wśród chabrów"></button>
+      <button type="button" data-lb="img/jb-portret-940.webp" aria-label="Powiększ zdjęcie: Joanna Brzezińska"><img src="img/jb-portret-470.webp" srcset="img/jb-portret-470.webp 470w, img/jb-portret-940.webp 940w" sizes="(max-width:899px) 86vw, 470px" width="470" height="580" loading="lazy" alt="Joanna Brzezińska w poradni Przestrzeń Dobrostanu w Wołominie"></button>
       <svg class="linia" viewBox="0 0 520 640" preserveAspectRatio="none" aria-hidden="true"><path d="M60 14C200 6 380 4 506 18c8 160 10 380-2 600-150 14-330 14-480 6M24 618C14 470 10 300 16 150c2-50 6-100 8-130"/></svg>
     </div>
     <div>
       <h2 id="h-om">Joanna Brzezińska</h2>
       <p class="wst">Z natury jestem raczej opiekunką niż ekspertką zza biurka - choć bez solidnej wiedzy nie da się robić tego, co robię. Najpierw tylko dla siebie odkryłam, jak wielki wpływ na samopoczucie i zdrowie ma to, co jemy, a potem przyszły zioła, naturopatia i praca z emocjami.</p>
       <p class="wst">To, co polecam, sprawdzam najpierw na sobie. Codziennie praktykuję jogę, kocham być w naturze, a wiosną i latem zbieram i przetwarzam zioła - na własny użytek i na herbatki, którymi częstuję kobiety w poradni. Rozumiem, jak trudno zmienić nawyki w zabieganym życiu, dlatego wspieram na każdym etapie tej zmiany.</p>
+      <h3>Wykształcenie i kwalifikacje</h3>
       <ul class="kwal">
         <li><b>Psychodietetyka</b> - studia podyplomowe, Uniwersytet SWPS</li>
-        <li><b>Mistrz naturopatii</b></li>
-        <li><b>Zielarstwo i fitoterapia</b></li>
-        <li><b>Dietetyka Tradycyjnej Medycyny Chińskiej</b></li>
+        <li><b>Tytuł Mistrza Naturopaty</b> - Izba Rzemieślnicza oraz Małej i Średniej Przedsiębiorczości w Katowicach</li>
+        <li><b>Zielarstwo</b> - Instytut Zielarstwa Polskiego i Terapii Naturalnych</li>
+        <li><b>Dietetyka profilaktyczna i lecznicza według Tradycyjnej Medycyny Chińskiej</b> - Centrum Terapii Odżywiania i Terapii Orkiszowe Pola u dr Agnieszki Krzemińskiej</li>
         <li><b>Studium Dialogu Motywującego</b></li>
         <li><b>Przeszkolenie w terapiach</b> - moksoterapia, bańki, masaż Kobido z elementami chińskiego masażu twarzy, Access Bars</li>
       </ul>
@@ -491,7 +499,16 @@ p{margin:0}
       </div>
     </div>
   </div>
-</section><section class="cta" aria-labelledby="h-cta">
+</section><section class="sek sek-g" id="poradnia" aria-labelledby="h-por">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2 id="h-por">W poradni</h2>
+      <p>Przestrzeń Dobrostanu na os. Słonecznej 4 w Wołominie. Tu rozmawiamy, układamy plan zmiany i tu odbywają się terapie.</p>
+    </div>
+    <ul class="por"><li><button type="button" data-lb="img/jb-gal1-1000.webp" aria-label="Powiększ zdjęcie: Joanna Brzezińska w poradni w Wołominie"><img src="img/jb-gal1-600.webp" srcset="img/jb-gal1-600.webp 600w, img/jb-gal1-1000.webp 1000w" sizes="(max-width:899px) 46vw, 23vw" width="600" height="900" loading="lazy" alt="Joanna Brzezińska w poradni w Wołominie"></button></li><li><button type="button" data-lb="img/jb-gal2-1000.webp" aria-label="Powiększ zdjęcie: Joanna Brzezińska ze szklanymi bańkami do masażu"><img src="img/jb-gal2-600.webp" srcset="img/jb-gal2-600.webp 600w, img/jb-gal2-1000.webp 1000w" sizes="(max-width:899px) 46vw, 23vw" width="600" height="900" loading="lazy" alt="Joanna Brzezińska ze szklanymi bańkami do masażu"></button></li><li><button type="button" data-lb="img/jb-gal3-1000.webp" aria-label="Powiększ zdjęcie: Bańka ogniowa - przygotowanie do zabiegu w poradni"><img src="img/jb-gal3-600.webp" srcset="img/jb-gal3-600.webp 600w, img/jb-gal3-1000.webp 1000w" sizes="(max-width:899px) 46vw, 23vw" width="600" height="900" loading="lazy" alt="Bańka ogniowa - przygotowanie do zabiegu w poradni"></button></li><li><button type="button" data-lb="img/jb-gal4-1000.webp" aria-label="Powiększ zdjęcie: Konsultacja przy biurku, ziołowa herbata w dzbanku"><img src="img/jb-gal4-600.webp" srcset="img/jb-gal4-600.webp 600w, img/jb-gal4-1000.webp 1000w" sizes="(max-width:899px) 46vw, 23vw" width="600" height="900" loading="lazy" alt="Konsultacja przy biurku, ziołowa herbata w dzbanku"></button></li></ul>
+  </div>
+</section>
+<section class="cta" aria-labelledby="h-cta">
   <svg class="linia" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C150 34 300 46 450 36c50-4 80-16 100-24 16-6 30 2 26 14-4 10-20 10-24 0 30 18 120 22 220 20 90-2 160-8 228-6"/></svg>
   <div class="wrap">
     <div>

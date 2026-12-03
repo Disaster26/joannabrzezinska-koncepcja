@@ -426,6 +426,37 @@ p{margin:0}
 .cookies .ak{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px}
 .cookies .btn{min-height:44px;padding:0 18px;font-size:.95rem}
 @media (min-width:700px){.cookies{left:24px;bottom:24px}}
+
+/* przestrzen dobrostanu */
+.pd{display:grid;gap:clamp(26px,3vw,56px);align-items:center}
+.pd-logo{margin:0;background:#fff;border-radius:6px;padding:clamp(18px,2vw,30px);width:min(62%,230px);box-shadow:0 10px 30px rgba(12,74,63,.08)}
+.pd-logo img{width:100%;height:auto}
+.pd h2{max-width:14em}
+.pd p{margin-top:16px;color:var(--mut);max-width:40em;font-size:1.04em}
+@media (min-width:900px){.pd{grid-template-columns:auto minmax(0,1fr)}.pd-logo{width:clamp(240px,20vw,340px)}}
+/* profil specjalistki */
+.prof{display:grid;gap:clamp(24px,3vw,60px);background:#fff;border-radius:4px;border-top:3px solid var(--t);padding:clamp(20px,2.6vw,48px);margin-bottom:clamp(22px,2.2vw,40px)}
+.prof-zd{margin:0;width:min(100%,400px);border-radius:4px;overflow:hidden;aspect-ratio:1025/1535;background:#dfe6e4}
+.prof-zd img{width:100%;height:100%;object-fit:cover}
+.prof h3{font-size:clamp(26px,2.2vw,40px)}
+.prof .rola{margin-top:6px;color:var(--t);font-weight:500}
+.prof .opis p{margin-top:14px;color:#2C3A37;max-width:42em}
+.prof .akcje{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.prof .kont{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px 24px}
+.prof .kont a{display:inline-flex;align-items:center;gap:8px;color:var(--td);text-decoration:none;font-weight:500}
+.prof .kont a:hover{text-decoration:underline;text-underline-offset:4px}
+.prof .kont svg{width:18px;height:18px;color:var(--t)}
+.prof .qr{display:none}
+@media (max-width:520px){.prof .akcje .btn{width:100%}}
+@media (min-width:1000px){
+  .prof{grid-template-columns:clamp(300px,26vw,400px) minmax(0,1fr);align-items:start}
+  .prof-zd{position:sticky;top:calc(var(--hh) + 24px)}
+  .prof .qr{display:flex;align-items:center;gap:18px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line);max-width:34em}
+  .prof .qr img{width:120px;height:120px;image-rendering:pixelated;flex:none}
+  .prof .qr span{color:var(--mut);font-size:.95em}
+  .prof .qr b{display:block;color:var(--td);font-weight:600}
+}
+.zes.jeden{grid-template-columns:1fr;max-width:900px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://joannabrzezinska.pl/#firma", "name": "Joanna Brzezińska - z uważnością ku zdrowiu", "description": "Konsultacje psychodietetyczne, naturopatia, dietetyka TCM i zielarstwo w Wołominie i online.", "url": "https://joannabrzezinska.pl/", "telephone": "+48501750410", "email": "joannabrzezinska.dietetyk@gmail.com", "image": "https://joannabrzezinska.pl/img/jb-portret-940.webp", "logo": "https://joannabrzezinska.pl/img/favicon.svg", "priceRange": "180-250 zł", "address": {"@type": "PostalAddress", "streetAddress": "os. Słoneczna 4", "postalCode": "05-200", "addressLocality": "Wołomin", "addressCountry": "PL"}, "areaServed": ["Wołomin", "Kobyłka", "Zielonka", "Radzymin", "Polska (online)"], "sameAs": ["https://www.instagram.com/z_uwaznoscia_ku_zdrowiu/", "https://www.facebook.com/joanna.brzezinska.zuwaznosciakuzdrowiu", "https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://joannabrzezinska.pl/"}, {"@type": "ListItem", "position": 2, "name": "Zespół", "item": "https://joannabrzezinska.pl/zespol/"}]}]}</script>
 </head>
@@ -470,22 +501,46 @@ p{margin:0}
   </div>
   <svg class="linia" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64C130 58 260 70 380 58c60-6 100-14 150-2C500 40 470 14 492 4c18-8 38 0 44 12 6-12 26-20 44-8 22 14-8 40-50 56 70 8 150 14 240 10 70-3 120-10 160-14"/></svg>
 </section>
-<section class="sek" id="zespol" aria-labelledby="h-zes">
-  <div class="wrap">
-    <div class="naglowek" style="display:block">
-      <p>W poradni na os. Słonecznej 4 pracuję razem z psychologiem i terapeutką. Nie uważam, że wiem wszystko - tematami, w których nie jestem kompetentna, się nie zajmuję, tylko kieruję do koleżanek. Do nich możesz umówić się także stąd.</p>
+<section class="sek" id="przestrzen" aria-labelledby="h-pd">
+  <div class="wrap pd">
+    <figure class="pd-logo"><img src="img/przestrzen-logo-400.webp" srcset="img/przestrzen-logo-400.webp 400w, img/przestrzen-logo-800.webp 800w" sizes="(max-width:899px) 230px, 340px" width="800" height="807" loading="lazy" alt="Logo poradni Przestrzeń Dobrostanu"></figure>
+    <div>
+      <h2 id="h-pd">Przestrzeń Dobrostanu</h2>
+      <p>Poradnia na os. Słonecznej 4 w Wołominie, którą dzielę z psycholog Dorotą Walaśkiewicz. Pracuje z nami także terapeutka czaszkowo-krzyżowa.</p>
+      <p>Nie uważam, że wiem wszystko - tematami, w których nie jestem kompetentna, się nie zajmuję, tylko kieruję do koleżanek. Do nich możesz umówić się także stąd.</p>
     </div>
+  </div>
+</section>
+<section class="sek sek-g" id="zespol" aria-labelledby="h-zes">
+  <div class="wrap">
     <figure class="zes-zd"><img src="img/zespol-900.webp" srcset="img/zespol-600.webp 600w, img/zespol-900.webp 900w, img/zespol-1200.webp 1200w" sizes="92vw" width="1200" height="900" loading="lazy" alt="Zespół poradni Przestrzeń Dobrostanu - Joanna Brzezińska, psycholog Dorota Walaśkiewicz i terapeutka Anna"></figure>
-    <div class="zes">
-      <article class="os">
-        <span class="mono" aria-hidden="true">D</span>
-        <div>
-          <h3>Dorota Walaśkiewicz</h3>
-          <p class="rola">psycholog</p>
-          <p>Psychoterapia, psychologia kryzysu i wsparcie seniorów. Pomaga przy bezsenności, lękach, depresji, stresie pourazowym i dolegliwościach psychosomatycznych. Przyjmuje dorosłych i dzieci, w poradni i online.</p>
-          <a class="btn" href="https://www.znanylekarz.pl/profil/dorota-walaskiewicz" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#kal"/></svg>Kalendarz Pani Doroty</a>
+    <div class="naglowek" style="display:block"><h2 id="h-zes">Zespół</h2></div>
+    <article class="prof" id="dorota-walaskiewicz" aria-labelledby="h-dw">
+      <figure class="prof-zd"><img src="img/dorota-walaskiewicz-800.webp" srcset="img/dorota-walaskiewicz-480.webp 480w, img/dorota-walaskiewicz-800.webp 800w, img/dorota-walaskiewicz-1025.webp 1025w" sizes="(max-width:999px) min(92vw, 400px), 400px" width="1025" height="1535" loading="lazy" alt="Dorota Walaśkiewicz, psycholog w poradni Przestrzeń Dobrostanu w Wołominie"></figure>
+      <div>
+        <h3 id="h-dw">Dorota Walaśkiewicz</h3>
+        <p class="rola">psycholog, terapeuta, doradca zawodowy</p>
+        <div class="opis">
+          <p>Od ponad 25 lat zajmuję się pracą z drugim człowiekiem. Ukończyłam studia psychologiczne oraz kilka kierunków studiów podyplomowych,  kilkanaście kursów /szkoleń /warsztatów, wszystkie by być lepszą specjalistką.</p>
+          <p>Specjalizuje się w terapii systemowej, terapii, która pomaga nam odnaleźć swoje miejsce w każdym z systemów w którym funkcjonujemy: rodzinny, szkolny, zawodowy, społeczny, środowiskowy …</p>
+          <p>Od 12 lat prowadzę własną firmę, dzięki temu mam bogate i różnorodne doświadczenie zawodowe. Pracuję na rzecz osób zagrożonych wykluczeniem społecznym dzięki współpracy z Ośrodkami Pomocy Społecznej, na rzecz osób z dysfunkcjami i niepełnosprawnościami współpracując z Powiatowym Centrum Pomocy Rodzinie oraz organizacjami pozarządowymi.</p>
+          <p>Cenie sobie pracę indywidualną, daje ona możliwości dobrania narzędzi i formy pracy do możliwości odbiorcy. Czasem jednak praca w zespole daje większe możliwości rozwoju lub poradzenia sobie z nurtującym nas tematem dlatego niezbędne są szkolenia/warsztaty.</p>
+          <p>Odbiorcami moich usług są dzieci od 5 r.ż., młodzież, dorośli, rodziny i małżeństwa.</p>
+          <p>Od 2005r. roku piszę , realizuję,  koordynuję, organizuję projekty na rzecz społeczności lokalnej.</p>
+          <p>Gdybym chciała opisać jaką jestem osobą to w kolejności realizacji: szanującą granice własne i  innych, pracowitą, dyskretną, samodzielną, kreatywną, lojalną, ciekawą świata, wrażliwą, odpowiedzialną.</p>
         </div>
-      </article>
+        <div class="akcje">
+          <a class="btn" href="https://www.znanylekarz.pl/z/iEdVhH" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#kal"/></svg>Umów wizytę w ZnanyLekarz</a>
+          <a class="lk" href="https://dorotawalaskiewicz.com/" target="_blank" rel="noopener">Strona Pani Doroty <svg aria-hidden="true"><use href="#str"/></svg></a>
+        </div>
+        <div class="kont">
+          <a href="tel:+48606442272"><svg aria-hidden="true"><use href="#tel"/></svg>606 442 272</a>
+          <a href="mailto:walaskiewicz.dorota@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>walaskiewicz.dorota@gmail.com</a>
+        </div>
+        <div class="qr"><img src="img/qr-dorota-walaskiewicz.png" width="500" height="500" loading="lazy" alt="Kod QR do strony Doroty Walaśkiewicz"><span><b>Zeskanuj telefonem</b>Kod otwiera stronę Pani Doroty - wygodnie, gdy przeglądasz na komputerze.</span></div>
+      </div>
+    </article>
+    <div class="zes jeden">
       <article class="os">
         <span class="mono" aria-hidden="true">A</span>
         <div>

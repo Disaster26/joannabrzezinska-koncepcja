@@ -426,6 +426,37 @@ p{margin:0}
 .cookies .ak{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px}
 .cookies .btn{min-height:44px;padding:0 18px;font-size:.95rem}
 @media (min-width:700px){.cookies{left:24px;bottom:24px}}
+
+/* przestrzen dobrostanu */
+.pd{display:grid;gap:clamp(26px,3vw,56px);align-items:center}
+.pd-logo{margin:0;background:#fff;border-radius:6px;padding:clamp(18px,2vw,30px);width:min(62%,230px);box-shadow:0 10px 30px rgba(12,74,63,.08)}
+.pd-logo img{width:100%;height:auto}
+.pd h2{max-width:14em}
+.pd p{margin-top:16px;color:var(--mut);max-width:40em;font-size:1.04em}
+@media (min-width:900px){.pd{grid-template-columns:auto minmax(0,1fr)}.pd-logo{width:clamp(240px,20vw,340px)}}
+/* profil specjalistki */
+.prof{display:grid;gap:clamp(24px,3vw,60px);background:#fff;border-radius:4px;border-top:3px solid var(--t);padding:clamp(20px,2.6vw,48px);margin-bottom:clamp(22px,2.2vw,40px)}
+.prof-zd{margin:0;width:min(100%,400px);border-radius:4px;overflow:hidden;aspect-ratio:1025/1535;background:#dfe6e4}
+.prof-zd img{width:100%;height:100%;object-fit:cover}
+.prof h3{font-size:clamp(26px,2.2vw,40px)}
+.prof .rola{margin-top:6px;color:var(--t);font-weight:500}
+.prof .opis p{margin-top:14px;color:#2C3A37;max-width:42em}
+.prof .akcje{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.prof .kont{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px 24px}
+.prof .kont a{display:inline-flex;align-items:center;gap:8px;color:var(--td);text-decoration:none;font-weight:500}
+.prof .kont a:hover{text-decoration:underline;text-underline-offset:4px}
+.prof .kont svg{width:18px;height:18px;color:var(--t)}
+.prof .qr{display:none}
+@media (max-width:520px){.prof .akcje .btn{width:100%}}
+@media (min-width:1000px){
+  .prof{grid-template-columns:clamp(300px,26vw,400px) minmax(0,1fr);align-items:start}
+  .prof-zd{position:sticky;top:calc(var(--hh) + 24px)}
+  .prof .qr{display:flex;align-items:center;gap:18px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line);max-width:34em}
+  .prof .qr img{width:120px;height:120px;image-rendering:pixelated;flex:none}
+  .prof .qr span{color:var(--mut);font-size:.95em}
+  .prof .qr b{display:block;color:var(--td);font-weight:600}
+}
+.zes.jeden{grid-template-columns:1fr;max-width:900px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://joannabrzezinska.pl/#firma", "name": "Joanna Brzezińska - z uważnością ku zdrowiu", "description": "Konsultacje psychodietetyczne, naturopatia, dietetyka TCM i zielarstwo w Wołominie i online.", "url": "https://joannabrzezinska.pl/", "telephone": "+48501750410", "email": "joannabrzezinska.dietetyk@gmail.com", "image": "https://joannabrzezinska.pl/img/jb-portret-940.webp", "logo": "https://joannabrzezinska.pl/img/favicon.svg", "priceRange": "180-250 zł", "address": {"@type": "PostalAddress", "streetAddress": "os. Słoneczna 4", "postalCode": "05-200", "addressLocality": "Wołomin", "addressCountry": "PL"}, "areaServed": ["Wołomin", "Kobyłka", "Zielonka", "Radzymin", "Polska (online)"], "sameAs": ["https://www.instagram.com/z_uwaznoscia_ku_zdrowiu/", "https://www.facebook.com/joanna.brzezinska.zuwaznosciakuzdrowiu", "https://booksy.com/pl-pl/280791_joanna-brzezinska-psychodietetyk_zdrowie_4277_wolomin"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://joannabrzezinska.pl/"}, {"@type": "ListItem", "position": 2, "name": "Kontakt", "item": "https://joannabrzezinska.pl/kontakt/"}]}]}</script>
 </head>
